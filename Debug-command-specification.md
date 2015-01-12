@@ -5,7 +5,6 @@ tns debug <platform> [--device <Device ID> | --emulator] [--attach | --detach] [
 
 Examples:
 tns debug android
-
 // starts the project in the current folder with V8 debuggger enabled
 
 tns debug android --appID com.example.MyApp
