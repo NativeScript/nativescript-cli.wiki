@@ -1,7 +1,7 @@
 The **debug** command is specified after **run** command.
 
 
-tns debug <platform> [[--device <Device ID>] | [--emulator]] [--attach | --detach] [--debuggerPort <port>] [--appID <app id>] --debug-brk
+tns debug <platform> [--device <Device ID> | --emulator] [--attach | --detach] [--debuggerPort <port>] [--appID <app id>] --debug-brk
 
 Examples:
 tns debug android
