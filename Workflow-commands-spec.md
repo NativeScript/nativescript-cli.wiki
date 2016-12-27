@@ -60,4 +60,7 @@
 - Expects that the application was already deployed on device by previous commands.
 - When started, checks whether there is a **.nslivesyncinfo** file specific for the app on the specified device. If yes, checks whether it points to the latest **.nsprepareinfo**. When they are different, transfers all application files that can be livesynced. The deploy command ensures that all native files are synced when the app was build and installed.
 - Starts watching for changes (exits at this point when **--no-watch** is used). When there is a change, detects whether the change requires a build or the files can be livesynced. Builds and reinstalls the app, or syncs only the changed files.
-
+- The following changes require a full build:
+   - changes in **package.json** files
+   - changes in **App_Resources** folder
+   - changes in **node_modules** folder if the change is within the **platforms** folder of a plugin which **package.json** file contains a **nativescript** key.
