@@ -16,7 +16,7 @@
 
 | Command | Action |
 | --- | --- |
-| `tns build <platform>` | Builds for all connected devices/emulators of the specified platform. |
+| `tns build <platform>` | Builds for all connected devices/emulators of the specified platform. If there are no connected devices, builds for emulator. |
 | `tns build <platform>  --emulator` | Builds for emulator. |
 | `tns build <platform> --device <device_name|device_id>` | Builds the project for the specified device/emulator. |
 | `tns build <platform> --forDevice` | Builds the project for generic device. |
@@ -30,6 +30,7 @@
 - Builds the project unconditionally when building for release or when the **--clean** option is set.
 - The app is installed on all devices for which it is build. 
 - On every device, checks whether the app with the same id and .nsbuildinfo is installed. If this is not the case, installs the app.
+- If there are no connected devices (or started emulators), starts a new emulator.
 
 # Run
 
