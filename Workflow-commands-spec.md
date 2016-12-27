@@ -44,7 +44,7 @@
 `tns debug <platform>` - prepares, builds, installs and starts the application on specified devices. Then attaches debugger. Watches for changes.
 
 - Executes the deploy command to deploy the app on all specified devices, then starts the livesync service and debugger.
-- Just starts the debugger (without all other steps) when using the **--attach** option.
+- Just starts the debugger (without all other steps) when using the **--start** option.
 - Doesn't watch for changes (just logs output) when using the **--no-watch** option.
 
 # Livesync
