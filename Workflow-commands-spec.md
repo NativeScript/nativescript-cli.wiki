@@ -26,7 +26,7 @@
 `tns deploy <platform>` - prepares, builds and installs the project on specififed devices.
 
 - Prepares the specified platform incrementally.
-- Builds the project if **.nsbuildinfo** is different from .nsprepareinfo and the changes can't be livesynced.
+- Builds the project if **.nsbuildinfo** is different from **.nsprepareinfo** and the changes can't be livesynced.
 - Builds the project unconditionally when building for release or when the **--clean** option is set.
 - The app is installed on all devices for which it is build. 
 - On every device, checks whether the app with the same id and .nsbuildinfo is installed. If this is not the case, installs the app.
