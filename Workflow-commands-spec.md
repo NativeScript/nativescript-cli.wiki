@@ -23,7 +23,7 @@
 
 # Deploy
 
-`tns deploy <platform>` - prepares, builds and installs the project on specififed devices.
+`tns deploy <platform>` - prepares, builds and installs the project on specified devices.
 
 - Prepares the specified platform incrementally.
 - Builds the project if **.nsbuildinfo** is different from **.nsprepareinfo** and the changes can't be livesynced.
