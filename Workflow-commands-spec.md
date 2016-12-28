@@ -38,7 +38,7 @@
 
 - Executes the deploy command to deploy the app on all specified devices, then starts the livesync service.
 - Exits right after starting the app when using the **--justlaunch** option.
-- Doesn't watch for changes (just logs output) when using the **--no-watch** option.
+- Doesn't watch for changes (just logs output) when using the **--no-watch** option or when building for release (using the **--release** flag).
 
 # Debug
 
