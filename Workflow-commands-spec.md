@@ -39,6 +39,18 @@
 - Executes the deploy command to deploy the app on all specified devices, then starts the livesync service.
 - Exits right after starting the app when using the **--justlaunch** option.
 - Doesn't watch for changes (just logs output) when using the **--no-watch** option or when building for release (using the **--release** flag).
+- Passing the **--emulator** flag forces the use of an emulator. If there is no emulator started, it starts the default one for the specified platform.
+
+# Emulate
+
+`tns emulate <platform>` - prepares, builds, installs and starts the application on specified emulators. Watches for changes.
+
+- This command behaves mostly the same way as `tns run` with the following differences:
+
+- `tns emulate <platform> --device <emulatorId|emulatorName>` - allows starting emulator/simulator with specific image.
+- `tns emulate <platform> --available-devices` - shows a table containing all connected devices and available emulators for the specified platform.
+
+* We should consider deprecating this command and syncing its behaviour with the `run` command.
 
 # Debug
 
