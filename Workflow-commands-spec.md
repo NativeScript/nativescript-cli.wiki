@@ -40,6 +40,9 @@
 - Exits right after starting the app when using the **--justlaunch** option.
 - Doesn't watch for changes (just logs output) when using the **--no-watch** option or when building for release (using the **--release** flag).
 - Passing the **--emulator** flag forces the use of an emulator. If there is no emulator started, it starts the default one for the specified platform.
+- In order to rebuild the application explicitly, `--clean` option should be used.
+
+
 
 # Emulate
 
